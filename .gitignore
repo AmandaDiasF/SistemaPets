@@ -1,0 +1,22 @@
+# Arquivos compilados Java
+*.class
+
+# Pastas de build/output
+/bin/
+/target/
+/out/
+
+# Configurações do Eclipse
+/.classpath
+/.project
+/.settings/
+
+# Arquivos temporários/sistema
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.bak
+
+# Dependências externas
+*.jar
